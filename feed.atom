@@ -1,10 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-01T00:18:47.436Z</id>
+    <id>urn:2026-12-02T00:16:27.617Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-01T00:18:47.436Z</updated>
+    <updated>2026-12-02T00:16:27.617Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[alpha()]]></title>
+        <id>https://css-tricks.com/?page_id=398844</id>
+        <link href="https://css-tricks.com/almanac/functions/a/alpha/"/>
+        <updated>2026-12-01T17:39:54.000Z</updated>
+        <summary type="html"><![CDATA[The CSS alpha() function takes a relative color and adds transparency to it.
+alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Social Engineering Attacks work and How to Defend Against Them]]></title>
+        <id>6b0efd53f95e25e6b6366733</id>
+        <link href="https://www.freecodecamp.org/news/social-engineering-attacks-developers/"/>
+        <updated>2026-12-01T17:01:07.000Z</updated>
+        <summary type="html"><![CDATA[Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Standardize Healthcare Data Using OMOP CDM and PySpark]]></title>
+        <id>6b0ef9214de318dc98dd0ba7</id>
+        <link href="https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/"/>
+        <updated>2026-12-01T16:43:13.000Z</updated>
+        <summary type="html"><![CDATA[Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d]]></summary>
+        <author>
+            <name>Lakshmi Mahabaleshwara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Learn Cybersecurity for Back End Developers]]></title>
+        <id>6b0eec38d8ddb3a3496c77d9</id>
+        <link href="https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/"/>
+        <updated>2026-12-01T15:48:08.000Z</updated>
+        <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
+        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
+        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
+        <updated>2026-12-01T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Secure Password Generator with Python]]></title>
+        <id>6b0e018d2cb66b3df319a012</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/"/>
+        <updated>2026-11-30T23:06:53.000Z</updated>
+        <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
+        <author>
+            <name>Sameer Qaiser</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS]]></title>
         <id>6b0d8efba84f8b699f29755c</id>
@@ -121,36 +182,6 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Use the GitHub CLI with GitHub Actions]]></title>
-        <id>6b04590fe116d564954b31ad</id>
-        <link href="https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/"/>
-        <updated>2026-11-23T15:17:35.000Z</updated>
-        <summary type="html"><![CDATA[GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing]]></summary>
-        <author>
-            <name>Rajdeep Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package]]></title>
-        <id>6b04581bc6f7393e301ba3cd</id>
-        <link href="https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/"/>
-        <updated>2026-11-23T15:13:31.000Z</updated>
-        <summary type="html"><![CDATA[Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl]]></summary>
-        <author>
-            <name>Chidiebere Njoku</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Network Firewalls for Enterprise Security Architecture]]></title>
-        <id>6b0457f1f1e50f6d0a06ec3f</id>
-        <link href="https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/"/>
-        <updated>2026-11-23T15:12:49.000Z</updated>
-        <summary type="html"><![CDATA[Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An]]></summary>
-        <author>
-            <name>Manish Shivanandhan</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Using Fallbacks for a Robust Front-End]]></title>
         <id>https://css-tricks.com/?p=396490</id>
         <link href="https://css-tricks.com/using-frontend-fallbacks/"/>
@@ -172,16 +203,6 @@ This is an archive of written articles about web development, web design, and we
 Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Write an API Migration Guide (With a Real Example)]]></title>
-        <id>6b009404336f5868385eb26f</id>
-        <link href="https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/"/>
-        <updated>2026-11-20T18:40:04.000Z</updated>
-        <summary type="html"><![CDATA[When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou]]></summary>
-        <author>
-            <name>Chosen Vincent</name>
         </author>
     </entry>
     <entry>
@@ -299,17 +320,6 @@ CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? 
         <updated>2026-11-09T15:49:48.000Z</updated>
         <summary type="html"><![CDATA[Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.
 CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: CSS-Tricks Redesign Preview]]></title>
-        <id>https://css-tricks.com/?p=397890</id>
-        <link href="https://css-tricks.com/css-tricks-redesign-preview/"/>
-        <updated>2026-11-06T18:52:59.000Z</updated>
-        <summary type="html"><![CDATA[Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.
-RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
         </author>
