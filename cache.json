@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398198",
+          "author": "Geoff Graham",
+          "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\nClarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-random-cache/",
+          "publishedOn": "2026-12-14T14:48:55.000Z",
+          "wordCount": 4077,
+          "title": "Clarifying random() Cache",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=398648",
           "author": "Declan Chidlow",
           "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -160,16 +170,6 @@
           "wordCount": 2648,
           "title": "What’s !important Newsletter #22",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396490",
-          "author": "Steve Frenzel",
-          "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-frontend-fallbacks/",
-          "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3446,
-          "title": "Using Fallbacks for a Robust Front-End",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
         }
       ]
     },
@@ -184,7 +184,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8509,
+          "wordCount": 8518,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -244,7 +244,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4813,
+          "wordCount": 4713,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -291,6 +291,16 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b20365f149b2e02bf9175e2",
+          "author": "Syed Zubeen",
+          "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
+          "publishedOn": "2026-12-14T18:33:02.000Z",
+          "wordCount": 6144,
+          "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
+        },
+        {
           "id": "6b1c2d8c4c030a962e79ea46",
           "author": "ishaan gupta",
           "description": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
@@ -336,7 +346,7 @@
           "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
           "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
           "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5791,
+          "wordCount": 5817,
           "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
         },
@@ -346,7 +356,7 @@
           "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
           "publishedOn": "2026-12-08T19:01:44.000Z",
-          "wordCount": 7273,
+          "wordCount": 7263,
           "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
         },
@@ -379,16 +389,6 @@
           "wordCount": 4143,
           "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
-        },
-        {
-          "id": "6b16c80352129e28ee2b8462",
-          "author": "Furqan Ashraf",
-          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
-          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
-          "publishedOn": "2026-12-07T14:51:47.000Z",
-          "wordCount": 6972,
-          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
         }
       ]
     }
