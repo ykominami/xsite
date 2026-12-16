@@ -1,10 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-15T00:16:06.850Z</id>
+    <id>urn:2026-12-16T00:14:53.063Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T00:16:06.850Z</updated>
+    <updated>2026-12-16T00:14:53.063Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained]]></title>
+        <id>6b21921bbf48f6d0600fc926</id>
+        <link href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"/>
+        <updated>2026-12-15T19:16:43.000Z</updated>
+        <summary type="html"><![CDATA[Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending]]></summary>
+        <author>
+            <name>Rohit Lakhotia</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[frame-sizing]]></title>
+        <id>https://css-tricks.com/?page_id=399644</id>
+        <link href="https://css-tricks.com/almanac/properties/f/frame-sizing/"/>
+        <updated>2026-12-15T14:50:05.000Z</updated>
+        <summary type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.
+frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging Mobile Applications On Real Devices]]></title>
+        <id>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</id>
+        <link href="https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"/>
+        <updated>2026-12-15T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena]]></title>
+        <id>6b208df72dc25ad043ca9864</id>
+        <link href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"/>
+        <updated>2026-12-15T00:46:47.000Z</updated>
+        <summary type="html"><![CDATA[Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.]]></summary>
+        <author>
+            <name>Samuel Emediong Thomas</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build an AI Agent with Encryption and Cryptographic Authorization]]></title>
         <id>6b20365f149b2e02bf9175e2</id>
@@ -171,16 +212,6 @@ What’s !important Newsletter #23 originally handwritten and published with lov
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Container Runtime in Go]]></title>
-        <id>6b1738fad14f0ce59994ecc5</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"/>
-        <updated>2026-12-07T22:53:45.000Z</updated>
-        <summary type="html"><![CDATA[When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di]]></summary>
-        <author>
-            <name>Karan Pratap Singh</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Let’s Create random() CSS Shapes]]></title>
         <id>https://css-tricks.com/?p=398876</id>
         <link href="https://css-tricks.com/random-css-shapes/"/>
@@ -189,16 +220,6 @@ What’s !important Newsletter #23 originally handwritten and published with lov
 Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Temani Afif</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS]]></title>
-        <id>6b16c8faf6b7d6fe39c7f860</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/"/>
-        <updated>2026-12-07T14:55:53.000Z</updated>
-        <summary type="html"><![CDATA[Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi]]></summary>
-        <author>
-            <name>Daria Filozop</name>
         </author>
     </entry>
     <entry>
@@ -315,17 +336,6 @@ RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and
 Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What’s !important Newsletter #22]]></title>
-        <id>https://css-tricks.com/?post_type=newsletters&amp;p=398637</id>
-        <link href="https://css-tricks.com/newsletter/whats-important-22/"/>
-        <updated>2026-11-23T19:33:31.000Z</updated>
-        <summary type="html"><![CDATA[Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!
-What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
     <entry>
