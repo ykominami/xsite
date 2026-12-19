@@ -17,7 +17,7 @@
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4687,
+          "wordCount": 4572,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -107,7 +107,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4707,
+          "wordCount": 4703,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -124,12 +124,22 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b248ccd6d7e2be42de2b9ab",
+          "author": "Vikrant Bhalodia",
+          "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
+          "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+          "publishedOn": "2026-12-18T01:30:53.000Z",
+          "wordCount": 12674,
+          "title": "How to Handle Errors and Retries in n8n Workflows",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
+        },
+        {
           "id": "6b23095a5001b2ba89367ac6",
           "author": "Naomi Carrigan",
           "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
           "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
           "publishedOn": "2026-12-16T21:57:46.000Z",
-          "wordCount": 2105,
+          "wordCount": 2328,
           "title": "Introducing Contributor Cohorts",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/46898fc4-ff48-4c65-8419-bd226cb8886c.png"
         },
@@ -169,7 +179,7 @@
           "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
           "publishedOn": "2026-12-14T18:33:02.000Z",
-          "wordCount": 6157,
+          "wordCount": 6135,
           "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
         },
@@ -212,16 +222,6 @@
           "wordCount": 4060,
           "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6bb83ff-f6ac-4d27-a151-88e936fdc7e0.png"
-        },
-        {
-          "id": "6b1854af2d49eaf3aac6cbbf",
-          "author": "Ophy Boamah",
-          "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
-          "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
-          "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5815,
-          "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
         }
       ]
     }
