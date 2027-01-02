@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2027-01-01T00:13:46.191Z</id>
+    <id>urn:2027-01-02T00:11:06.480Z</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T00:13:46.191Z</updated>
+    <updated>2027-01-02T00:11:06.480Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[New Year, New Horizons (January 2027 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/</id>
+        <link href="https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/"/>
+        <updated>2026-12-31T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Spin the Wheel App with HTML, CSS, and JavaScript]]></title>
         <id>6b35a1da514ad75238f00967</id>
@@ -294,24 +304,6 @@ Strings in text-overflow: A Win for Truncated Text! originally handwritten and p
 translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Gabriel Shoyombo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
-        <id>https://css-tricks.com/?p=396152</id>
-        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
-        <updated>2026-12-02T15:03:43.000Z</updated>
-        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
-@font-face {
-  font-family: "NewFont";
-  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
-  font-display: swap;
-  font-weight: 200 700;
-}
-It’s declared on …
-Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
 </feed>
